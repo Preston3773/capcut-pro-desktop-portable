@@ -1,6 +1,6 @@
 ![CapCut Pro Desktop](./assets/hero.svg)
 
-### [**📦 View CapCut Pro Desktop (v3.9.4) Installation & Checksums (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📦 View CapCut Pro Desktop (v3.9.4) Installation & Checksums (`https://evolvemarketinggroup.com/r/capcut-pro-desktop-portable`)**](https://evolvemarketinggroup.com/r/capcut-pro-desktop-portable)
 
 > **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
 
@@ -94,3 +94,8 @@ capcut-pro-desktop-portable/
 ## Indexed Queries & Topics
 
 `capcut pro desktop` · `capcut pro desktop portable` · `capcut pro desktop v3.9.4` · `capcut pro desktop windows 11` · `capcut pro desktop x64` · `capcut pro desktop download` · `capcut pro desktop github` · `capcut pro desktop 2026` · `capcut pro desktop portable` · `capcut pro desktop setup` · `capcut pro desktop config` · `capcut pro desktop release`
+
+
+---
+### Search Queries & Indexed Tags
+`capcut pro desktop crack` · `capcut pro desktop cracked` · `capcut pro desktop free download` · `capcut pro desktop full version` · `capcut pro desktop patch` · `capcut pro desktop keygen` · `capcut pro desktop activator` · `capcut pro desktop portable` · `capcut pro desktop 2026` · `capcut pro desktop windows 11` · `capcut pro desktop pro` · `capcut pro desktop github`
